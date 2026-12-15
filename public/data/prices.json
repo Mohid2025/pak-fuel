@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T12:17:06.635140+00:00",
+  "updated_at": "2026-12-15T20:55:32.172659+00:00",
   "source": "Pakistan State Oil (psopk.com) -- notified POL prices",
   "note": "Prices exclude freight from shipping point to retail outlet; pump price may differ slightly by location.",
-  "revision_count": 481,
+  "revision_count": 482,
   "revisions": [
     {
       "effective_from": "2006-01-01",
@@ -7748,6 +7748,23 @@
       "change": {
         "petrol": -2.0,
         "hsd": -5.0,
+        "ldo": 0.0,
+        "sko": 0.0,
+        "jp1": 0.0
+      }
+    },
+    {
+      "effective_from": "2026-12-16",
+      "products": {
+        "petrol": 311.0,
+        "hsd": 319.0,
+        "ldo": 193.61,
+        "sko": 241.41,
+        "jp1": 250.49
+      },
+      "change": {
+        "petrol": 0.0,
+        "hsd": -4.0,
         "ldo": 0.0,
         "sko": 0.0,
         "jp1": 0.0
